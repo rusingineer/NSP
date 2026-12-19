@@ -1,17 +1,19 @@
+hysteria://137.175.82.41:20022?alpn=h3&auth=dongtaiwang.com&downmbps=55&password=dongtaiwang.com&servername=bing.com&insecure=1&peer=bing.com&sub_tag=R002-260618&upmbps=11&x_toolall-mihomo=true&udp=true#%F0%9F%87%BA%F0%9F%87%B8US_556%7C303KB%2Fs%7CR002-260618%20%5B20f46d23415f%5D
+hysteria://137.175.82.42:20022?alpn=h3&auth=dongtaiwang.com&downmbps=20&insecure=1&sub_tag=R002-260618&upmbps=20&x_toolall-mihomo=true&udp=true#%F0%9F%87%BA%F0%9F%87%B8US_482%7C296KB%2Fs%7CR002-260618%20%5B5ddfc840e409%5D
+hysteria://137.175.82.43:20022?alpn=h3&auth_str=dongtaiwang.com&downmbps=20&obfsParam=&insecure=1&peer=bing.com&sub_tag=K001-260618&upmbps=20&udp=true#%F0%9F%87%BA%F0%9F%87%B8US_379%7C398KB%2Fs%7CK001-260618%20%5B9990c2be1675%5D
+hysteria://163.172.117.163:36699?alpn=h3&auth=dongtaiwang.com&downmbps=55&password=dongtaiwang.com&servername=bing.com&insecure=1&peer=bing.com&upmbps=11#%F0%9F%87%AB%F0%9F%87%B7FR_1%7C1.1MB%2Fs%7CGPT%E2%81%BA%7C33%25
+hysteria://195.154.44.227:55668?alpn=h3&auth=github.com/Alvin9999-newpac/fanqiang&downmbps=20&insecure=1&sub_tag=R002-260618&upmbps=20&x_toolall-mihomo=true&udp=true#%F0%9F%87%AB%F0%9F%87%B7FR_78%7C280KB%2Fs%7CR002-260618%20%5B7d494a62719f%5D
 hysteria://198.200.57.142:22335/?insecure=1&auth=github.com/Alvin9999-newpac/fanqiang&upmbps=11&downmbps=55&alpn=h3#4Nika-0212be6707
+hysteria://204.202.24.20:35678?alpn=h3&auth=dongtaiwang.com&downmbps=100&insecure=1&sub_tag=R002-260618&upmbps=100&x_toolall-mihomo=true&udp=true#%F0%9F%87%BA%F0%9F%87%B8US_983%7C522KB%2Fs%7CR002-260618%20%5B56a4517b9ea4%5D
 hysteria://208.87.243.187:15823?upmbps=100&downmbps=100&auth=dongtaiwang.com&insecure=1&peer=apple.com&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Los%20Angeles%20%F0%9F%8C%8E%20HY1-UDP-TLS%204%E2%83%A3
+hysteria://38.6.222.131:11008?alpn=h3&auth=dongtaiwang.com&downmbps=55&password=dongtaiwang.com&servername=bing.com&insecure=1&peer=bing.com&sub_tag=R002-260618&upmbps=11&x_toolall-mihomo=true&udp=true#%F0%9F%87%BA%F0%9F%87%B8US_468%7C242KB%2Fs%7CR002-260618%20%5Bddedb3add23f%5D
+hysteria://38.6.222.132:11008?alpn=h3&auth=dongtaiwang.com&downmbps=55&password=dongtaiwang.com&servername=bing.com&insecure=1&peer=bing.com&sub_tag=R002-260618&upmbps=11&x_toolall-mihomo=true&udp=true#%F0%9F%87%BA%F0%9F%87%B8US_382%7C381KB%2Fs%7CR002-260618%20%5Bf70229998a94%5D
 hysteria://5.83.129.143:26691?alpn=h3&auth_str=dongtaiwang.com&downmbps=55 Mbps&obfsParam=&protocol=udp&insecure=1&peer=apple.com&sub_tag=K001-260618&upmbps=11 Mbps&udp=true#%F0%9F%87%A9%F0%9F%87%AADE_18%7C790KB%2Fs%7CK001-260618%2001
 hysteria://5.83.129.153:20088?alpn=h3&auth_str=dongtaiwang.com&downmbps=1000&obfsParam=&protocol=udp&insecure=1&peer=apple.com&sub_tag=C002-260622&upmbps=500&udp=true#%F0%9F%87%A9%F0%9F%87%AADE_11%7C795KB%2Fs%7CC002-260622%2001
 hysteria://5.83.129.90:54177?alpn=h3&auth_str=dongtaiwang.com&downmbps=1000&obfsParam=&protocol=udp&insecure=1&peer=apple.com&sub_tag=C002-260622&upmbps=500&udp=true#%F0%9F%87%A9%F0%9F%87%AADE_5%7C600KB%2Fs%7CC002-260622%2001
 hysteria://51.159.226.1:49003?upmbps=11&downmbps=55&auth=dongtaiwang.com&insecure=1&peer=apple.com&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Haarlem%20%F0%9F%8C%8D%20HY1-UDP-TLS%204%E2%83%A3
-hysteria://62.210.28.175:24667?alpn=h3&auth=dongtaiwang.com&downmbps=55&password=dongtaiwang.com&servername=bing.com&insecure=1&peer=bing.com&upmbps=11#%F0%9F%87%AB%F0%9F%87%B7FR_1%7C2.2MB%2Fs%7CGPT%E2%81%BA%7CD%2B%7C33%25
-hysteria://62.210.70.191:24667?alpn=h3&auth=dongtaiwang.com&downmbps=55 Mbps&protocol=udp&insecure=1&peer=bing.com&upmbps=11 Mbps&x_toolall-mihomo=true#%F0%9F%87%AB%F0%9F%87%B7FR_2%7C2.1MB%2Fs%7CGPT%E2%81%BA%7CD%2B%7C33%25
-hysteria://dongtaiwang.com@137.175.82.41:20022?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8_US_%E7%BE%8E%E5%9B%BD_IPV4%20(3)
-hysteria://dongtaiwang.com@137.175.82.42:20022?upmbps=20&downmbps=20&security=tls&sni=bing.com&insecure=1&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8_US_%E7%BE%8E%E5%9B%BD_IPV4%20(2)
-hysteria://dongtaiwang.com@137.175.82.43:20022?upmbps=20&downmbps=20&security=tls&sni=bing.com&insecure=1&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8_US_%E7%BE%8E%E5%9B%BD_IPV4%20(4)
+hysteria://62.210.124.132:24667?alpn=h3&auth_str=dongtaiwang.com&downmbps=55&obfsParam=&insecure=1&peer=bing.com&sub_tag=K001-260618&upmbps=11&udp=true#%F0%9F%87%AB%F0%9F%87%B7FR_45%7C299KB%2Fs%7CK001-260618%20%5B9a8dac8547c0%5D
+hysteria://62.210.70.191:24667?alpn=h3&auth=dongtaiwang.com&downmbps=55&protocol=udp&insecure=1&sub_tag=R002-260618&upmbps=11&x_toolall-mihomo=true&udp=true#%F0%9F%87%AB%F0%9F%87%B7FR_49%7C297KB%2Fs%7CR002-260618%20%5Bc7c5ec8a3672%5D
 hysteria://dongtaiwang.com@137.175.82.44:20022?upmbps=11&downmbps=55&security=tls&insecure=1&alpn=h3#4Mohsen-2feec4554a
-hysteria://dongtaiwang.com@163.172.117.163:36699?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%F0%9F%87%AB%F0%9F%87%B7_FR_%E6%B3%95%E5%9B%BD_IPV4
 hysteria://dongtaiwang.com@38.6.222.130:11008?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#4FreeIran-0a47c624bb
-hysteria://dongtaiwang.com@38.6.222.131:11008?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8_US_%E7%BE%8E%E5%9B%BD_IPV4%20(3)
-hysteria://dongtaiwang.com@38.6.222.132:11008?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8_US_%E7%BE%8E%E5%9B%BD_IPV4%20(4)
-hysteria://dongtaiwang.com@62.210.124.132:24667?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%F0%9F%87%AB%F0%9F%87%B7_FR_%E6%B3%95%E5%9B%BD_IPV4
+hysteria://dongtaiwang.com@62.210.28.175:24667?upmbps=11&downmbps=55&security=tls&sni=bing.com&insecure=1&alpn=h3#%F0%9F%87%AB%F0%9F%87%B7_FR_%E6%B3%95%E5%9B%BD_IPV4%20(2)
